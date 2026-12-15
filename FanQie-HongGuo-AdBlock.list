@@ -1,6 +1,6 @@
 # 番茄小说 & 红果短剧 去广告 - Quantumult X Filter
 # 来源: https://github.com/liidolidol/fanqie-hongguo-adblock
-# 用法: 配置 → 过滤规则 → 引用/资源 → 添加本地或远程，策略选 reject（勿勾 force-policy，否则下方 direct 失效）
+# 用法: 分流 → 右上角新建引用 → 粘贴本文件 URL（勿勾 force-policy，否则下方 direct 失效）
 
 # —— 拦截 ——
 HOST,dig.bdurl.net,reject
