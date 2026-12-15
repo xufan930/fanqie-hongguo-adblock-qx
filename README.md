@@ -11,18 +11,27 @@
 
 ## 安装（Quantumult X）
 
+### 远程直链
+
+过滤规则：
+```
+https://raw.githubusercontent.com/xufan930/fanqie-hongguo-adblock-qx/main/FanQie-HongGuo-AdBlock.list
+```
+
+重写：
+```
+https://raw.githubusercontent.com/xufan930/fanqie-hongguo-adblock-qx/main/FanQie-HongGuo-AdBlock.conf
+```
+
 ### 1. 过滤规则
 
-配置 → 过滤规则 → 引用 → 添加：
-
-- 本地：选 `FanQie-HongGuo-AdBlock.list`
-- 或把该文件放到可访问的 raw 地址后填远程 URL
+配置 → 过滤规则 → 引用 → 添加上面的过滤规则链接。
 
 **注意：** 不要勾选 `force-policy`，否则文件里的 `direct` 放行规则会失效。
 
 ### 2. 重写
 
-配置 → 重写 → 引用 → 添加 `FanQie-HongGuo-AdBlock.conf`  
+配置 → 重写 → 引用 → 添加上面的重写链接。  
 并确保已启用 **MITM**（安装并信任证书）。
 
 ### 3. 生效
